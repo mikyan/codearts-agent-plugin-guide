@@ -1,0 +1,25 @@
+README.md
+  s_0a8c632e533280::t_4611bd1593c112 110
+research/2026-12-15.md
+  s_0a8c632e533280::t_4611bd1593c112 1-116
+research/2026-12-15.en.md
+  s_0a8c632e533280::t_4611bd1593c112 1-116
+README.en.md
+  s_0a8c632e533280::t_4611bd1593c112 110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.7.3",
+  "base_commit_sha": "fba3c3f0c92fc49e41545b66d3cf86131d7c93bc",
+  "prompts": {},
+  "sessions": {
+    "s_0a8c632e533280": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a277db-e55f-74c0-a841-fedb405cd48c",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "AI_BA <ai_ball@outlook.com>"
+    }
+  }
+}
